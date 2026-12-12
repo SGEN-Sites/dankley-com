@@ -1,0 +1,3857 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json#site-reforge-redirect-map",
+  "headers": [
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/about",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/accessibility",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/app-download",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brand-popup-application",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/1slice",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/alchemy-pure",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/ayrloom",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/bodega-boyz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/camino",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/fernway",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/hai",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/jaunty",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/layup",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/mfny",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/olio",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/pax",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/royal-leaf",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/stiiizy",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/toro-glass",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/trout-and-co",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/brands/umamii",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/contact",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/delivery",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/events",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/events/710",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/concentrates-101-rosin-resin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/edibles-guide-start-low",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/fidi-lunch-break-guide",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/first-delivery-walkthrough",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/first-dispensary-visit-guide",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/flower-buying-guide",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/home-storage-safety",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/how-cannabis-delivery-works-ny",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/how-to-read-a-coa",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/indica-sativa-terpenes-truth",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/licensed-vs-delivery-apps",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/lirr-dispensary-guide",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/nassau-county-weed-delivery",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/ny-cannabis-purchase-limits",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/pre-rolls-guide",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/tinctures-101",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/vapes-101-batteries-carts",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/learn/verify-licensed-dispensary-ny",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/battery-park-city",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/chinatown",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/civic-center",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/deals",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/fulton-center",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/lower-east-side",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/rewards",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/shop/concentrates",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/shop/edibles",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/shop/flower",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/shop/pre-rolls",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/shop/vapes",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/soho",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/south-street-seaport",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/tribeca",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/two-bridges",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/manhattan/wall-street",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/privacy-policy",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/cart",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/accessory",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/beverages",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/carts",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/concentrate",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/edible",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/flower",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/preroll",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/category/specials",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-bliss-pills-1-1-thccbd-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-bliss-pills-1-1-thccbd-2pk-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-boost-30",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-boost-5-pills-2pk-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-chill-pills-1-1-5-thccbgcbd-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-chill-pills-1-5-thccbd-2pk-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-genius-pills-1-1-1-thccbdcbg-30pk-75mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-genius-pills-1-1-1-thccbdcbg-4pk-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-go-chocolate-coffee-beans-1-1-thccbd-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-go-pills-1-1-thccbd-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-go-pills-1-1-thccbd-2pk-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-love-pills-1-1-thccbd-4pk-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-relief-am-sour-watermelon-gummies-4pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-relief-am-sour-watermelon-single-gummy-25mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-relief-pm-plum-gummies-4pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1906-1906-relief-pm-plum-single-gummy-25mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-berried-treasure-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-cherrylicious-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-last-supper-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-mac-1-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-papaya-fuel-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-sour-dawg-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-sowahh-diesel-bx2-preroll-1-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-udderly-strawberry-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-udderly-strawberry-preroll-1-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/1slice-1slice-zowahh-v2-0-preroll-1-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/2x-baked-2x-baked-diesel-burger-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/2x-baked-2x-baked-papaya-bomb-x-trop-cherry-hash-hole-1-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/2x-baked-2x-baked-purple-punch-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/5-boro-5-boro-cereal-milk-flower-0-7g-dime",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/5-boro-5-boro-permanent-marker-flower-0-7g-dime",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/a1-ducksauce-a1-ducksauce-lotus-flower-bomb-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-apricot-cold-cure-live-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-bolinas-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-bolinas-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-cel-ray-flower-0-7g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-double-og-preroll-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-forbidden-grapefruit-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-grape-bubblegum-flower-0-7g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-grape-bubblegum-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-guava-cold-cure-live-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-marakesh-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-night",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-papaya-cookies-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alchemy-pure-alchemy-pure-saffron-flower-0-7g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/alien-labs-alien-labs-brain-wash-flower-14g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/american-hash-makers-ahm-ice-cream-cake-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/american-hash-makers-ahm-papaya-cake-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/anthem-anthem-acapulco-gold-glass-tip-infused-preroll-5pk-x-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/anthem-anthem-blue-dream-glass-tip-infused-prerolls-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/anthem-anthem-durban-poison-glass-tip-infused-prerolls-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/anthem-anthem-jet-fuel-infused-preroll-glass-tip-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/anthem-anthem-jet-fuel-infused-preroll-glass-tip-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/anthem-anthem-king-louis-xiii-glass-tip-infused-preroll-5pk-x-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-alaskan-thunder-fuck-aio-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-beverage-enhancer-tincture-300mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-black-cherry-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-blue-widow-aio-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-cereal-milk-aio-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-cherry-cola-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-cran-apple-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-dreamweaver-1-3-thccbn-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-everyday-drops-tinctures-15-45-1-1-thccbdcbcthcv-150mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-half-half-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-high-dose-tincture-1000mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-honeycrisp-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-honeycrisp-5-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-lemonade-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-lime-haze-distillate-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-lychee-dream-aio-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-orange-creamsicle-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-orchard-sunrise-10-5-thccbg-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-pillow-talk-2-1-thccbn-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-pillow-talk-300-1500-thccbn-tincture-300mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-pineapple-express-aio-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-pineapple-mango-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-rescue-topicals-1000-1000-thccbd-1000mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-restore-topicals-1000-1000-thccbd-1000mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-revive-1000-1000-thccbd-balm-2-3oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-root-beer-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-rose-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-sour-watermelon-1-1-1-thccbdcbg-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-vanilla-cola-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ayrloom-ayrloom-yuzu-citrus-10-5-thccbd-beverage-12oz",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/blaze-blaze-grape-gas-indoor-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/blaze-blaze-jelly-cake-indoor-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/blaze-blaze-lemon-cherry-x-z-animal-indoor-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/blaze-blaze-permanent-cherries-indoor-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/blaze-blaze-tangerine-twist-indoor-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-blueberry-muffin-loosie-diamond-infused-preroll-1-25g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-brooklyn-cherries-x-lemon-cherry-gelato-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-bubble-gum-gelato-x-cotton-candy-breath-indica-x-indica-deuces-duel-chamber-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-candy-funk-x-peach-sherbert-hybrid-x-hybrid-deuces-duel-chamber-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-king-cone-refined-1g-1pk",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-king-cones-refined-1g-3pk",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-party-cone-refined-2g-1pk",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-party-cone-unrefined-2g-1pk",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-oj-hi-c-x-vanilla-creme-brulee-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-orange-burst-loosie-diamond-infused-preroll-1-25g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-peach-gasolina-loosie-diamond-infused-preroll-1-25g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-pink-guava-runtz-x-blueberry-certz-indica-x-indica-deuces-duel-chamber-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-sour-diesel-x-uptown-haze-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/bodega-boyz-bodega-boyz-watermelon-z-x-pineapple-slushie-sativa-x-sativa-deuces-duel-chamber-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-chews-boysenberry-10-5-5-thccbncbg-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-chews-forest-berry-10-5-5-thcthcvcbc-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-chews-golden-peach-10-10-thccbg-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-chews-pineapple-paradise-10-10-thccbc-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-freshly-squeezed-gummies-5-10-thccbg-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-midnight-blueberry-gummies-5-1-thccbn-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-pineapple-habanero-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-sours-blackberry-dream-gummies-101010-cbdcbnthc-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-sours-strawberry-sunset-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-sours-tropical-burst-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-sours-watermelon-spritz-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-sparkling-pear-gummies-2-6-thccbd-20pk-40mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-wild-berry-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/camino-camino-wild-cherry-gummies-5-5-5-thccbgcbc-20pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-black-currant-nighttime-gummies-1-1-1-thccbdcbn-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-black-currant-thc-seltzer-10-10-thccbd-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-blue-razz-anytime-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-cran-apple-nighttime-gummies-1-1-thccbn-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-cran-raspberry-thc-seltzer-10-10-thccbd-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-mango-passionfruit-daytime-gummies-1-1-thccbg-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-passionfruit-anytime-gummies-1-1-thccbd-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-ruby-grapefruit-thc-seltzer-10-10-thccbd-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/cycling-frog-cycling-frog-wild-cherry-thc-seltzer-10-10-thccbd-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-alpine-strawberry-aio-traveler-pro-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-banana-bread-aio-traveler-pro-vape-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-glass-slipper-live-aio-traveler-pro-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-mandarin-orange-cart-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-pineapple-express-aio-traveler-pro-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-pumpkin-spice-aio-traveler-pro-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-purple-sunset-live-aio-traveler-pro-vape-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/fernway-fernway-red-headed-stranger-aio-traveler-vape-0-3g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/find-find-double-og-chem-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/focus-v-focus-v-carta-3-kit-black",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/frosty-frosty-moonbow-live-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/grassroots-grassroots-blue-lobster-flower-14g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/harney-brothers-harney-brothers-big-apple-1-1-cbd-thc-juice-drink-16oz-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/harney-brothers-harney-brothers-blood-orange-1-1-cbd-thc-herbal-tea-16oz-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/harney-brothers-harney-brothers-butterfly-disco-lemonade-1-1-cbd-thc-juice-drink-16oz-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/harney-brothers-harney-brothers-just-thc-tincture-30ml-1000mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/hepworth-hepworth-bermuda-triangle-live-resin-sugar-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/hepworth-hepworth-terp-poison-live-resin-sugar-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/holiday-holiday-airplane-mode-blueberry-black-tea-beverage-10-5-thccbg-12oz-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/holiday-holiday-day-trip-lemon-lime-slushie-beverage-12oz-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/holiday-holiday-golden-hour-fruit-punch-beverage-12oz-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/holiday-holiday-leisure-mango-jasmine-green-tea-beverage-10-5-thccbd-12oz-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/honey-king-honey-king-gorilla-glue-hybrid-kief-diamond-infused-preroll-1-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/honey-king-honey-king-grape-ape-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/honey-king-honey-king-grape-ape-indica-liquid-diamond-live-resin-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/honey-king-honey-king-kosher-kush-hybrid-liquid-diamond-live-resin-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/honey-king-honey-king-strawberry-diesel-sativa-diamond-infused-preroll-1-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/honey-king-honey-king-strawberry-lemon-haze-sativa-liquid-diamond-live-resin-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/international-hash-international-hash-cherry-slushie-cold-cure-hash-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/international-hash-international-hash-garlic-naan-cold-cure-hash-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-apples-bananas-liquid-diamonds-aio-1-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-blueberry-stacks-hash-rosin-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-crunch-n-munch-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-dreamberry-live-rosin-gummies-2pk-20mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-gelato-33-live-resin-cart-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-ghost-train-haze-distillate-aio-1-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-heir-heads-live-resin-cart-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-jokerz-candy-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-lemon-cherry-gelato-aio-distillate-1-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-lemon-fresh-hash-hole-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-lsd-distillate-cart-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-mango-sunrise-nano-edibles-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-mango-sunrise-nano-edibles-20mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-nimbus-snacks-live-resin-cart-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-pineapple-express-distillate-cart-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-rainbow-sherbet-distillate-aio-1-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-sour-orchard-hash-rosin-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-sour-watermelon-nano-edibles-20mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jaunty-jaunty-strawberry-fields-hash-rosin-gummies-10pk-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/jetty-extracts-jetty-extracts-ccell-m3-mini-510-thread-battery",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/layup-layup-beverage-lemonade-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/layup-layup-beverage-limeade-10mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-candy-rain-live-resin-cart-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-chemdog-live-resin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-chemdog-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-hash-burger-live-resin-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-hash-burger-live-resin-cart-2pk-x-0-5g-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-hash-burger-live-rosin-badder-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-hash-burger-x-hash-burger-live-resin-infused-preroll-4pk-x-0-75g-3g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-honey-banana-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-oishii-live-resin-tinctures-394mg-15ml",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-sour-diesel-live-resin-cart-2pk-x-0-5g-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/mfny-mfny-super-lemon-haze-live-resin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/olio-olio-jelly-roller-cold-cure-live-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/olio-olio-jelly-roller-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/olio-olio-jelly-roller-rosin-aio-vape-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/olio-olio-live-rosin-gummies-sour-cranberry-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/olio-olio-live-rosin-gummies-sour-grape-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/olio-olio-rainbow-sketti-live-rosin-cart-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-black-era-go-battery",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-black-era-lite-battery",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-blue-dream-live-rosin-with-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-blue-gelato-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-blue-zushi-high-purity-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-blueberry-lavender-lemon-sleep-gummies-10pk-1-1-1-thccbncbd-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-durban-poison-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-four-dry-herb-vaporizer-aurora-burst",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-four-dry-herb-vaporizer-onyx",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-gmo-cookies-high-purity-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-heirloom-peach-live-rosin-gummies-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-jack-herer-live-rosin-with-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-limoncello-haze-live-rosin-with-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-london-pound-cake-high-purity-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-london-pound-cake-high-purity-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-mini-2-dry-herb-vaporizer-onyx",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-northern-lights-live-rosin-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-oxblood-era-go-battery",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-passionfruit-guava-uplift-gummies-10pk-2-1-thcthcv-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-pineapple-express-live-rosin-with-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-platinum-purple-og-infused-flower-pucks-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-purple-afghani-live-rosin-with-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-rainbow-belts-live-rosin-diamonds-pod-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-raspberry-cherry-blossom-focus-gummies-10pk-1-1-1-thccbdcbg-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-raspberry-lime-live-rosin-gummies-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-sour-diesel-high-purity-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-strawberry-cough-high-purity-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-white-widow-high-purity-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/pax-pax-wild-strawberry-live-rosin-gummies-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/riptip-riptip-amazonite-glass-filter-tip-11mm-decal",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/riptip-riptip-clear-glass-filter-tip-11mm-etched",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/riptip-riptip-jet-black-glass-filter-tip-11mm-etched",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-black-maple-preroll-2pk-x-0-5g-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-motor-breath-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-orange-push-pop-rosin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-papaya-mimosa-live-rosin-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-pinnacle-rosin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-shake-shack-rosin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-shake-shack-rosin-jar-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-super-lemon-haze-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-triangle-x-wedding-cake-live-rosin-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-tropical-cocktail-live-rosin-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/royal-leaf-royal-leaf-white-chocolate-chip-rosin-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-amnesia-haze-hash-infused-preroll-10pk-x-0-5g-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-biscotti-jealousy-hash-infused-preroll-10pk-x-0-5g-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-blue-dream-preroll-2pk-x-0-5g-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-blueberry-dj-cut-hash-infused-preroll-10pk-x-0-5g-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-ghost-train-haze-2-classics-preroll-7pk-x-0-7g-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-og-18-doobies-preroll-7pk-x-0-5g-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-sour-diesel-classics-preroll-7pk-x-0-7g-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-sour-diesel-hash-infused-preroll-2pk-x-0-5g-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/ruby-farms-ruby-farms-sunset-sherbert-hash-infused-preroll-10pk-x-0-5g-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/select-briq-2-live-resin-series-rainbow-zelato-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/smoakland-smoakland-blue-dream-flower-28g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-apple-fritter-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-bar-battery-black",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-biscotti-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-biscotti-live-resin-infused-preroll-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-blue-burst-live-resin-infused-prerolls-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-blue-dream-live-resin-infused-preroll-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-gelato-infused-preroll-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-gelato-live-resin-infused-preroll-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-granddaddy-purple-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-king-louis-xiii-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-king-louis-xiii-live-resin-infused-preroll-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-magic-melon-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-magic-melon-distillate-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-ny-diesel-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-og-kush-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-orange-sunset-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-pineapple-express-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-pineapple-express-infused-preroll-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-premium-jack-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-skywalker-og-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-sour-diesel-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-sour-tangie-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-strawberry-cough-live-resin-infused-prerolls-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-strawberry-mango-infused-preroll-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-strawberry-mango-live-resin-infused-preroll-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-super-lemon-haze-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-watermelon-z-distillate-aio-0-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-watermelon-z-live-resin-infused-prerolls-5pk-x-0-5g-2-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-xl-pro-battery-camo",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-xl-pro-battery-cheetah",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/stiiizy-stiiizy-xl-pro-battery-pearl",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/trout-co-trout-co-champaya-tier-2-live-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/trout-co-trout-co-morning-mimosa-tier-2-live-rosin-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-cherry-cured-resin-gummies-10pk-x-10mg-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-field-notes-cured-resin-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-gary-payton-live-rosin-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-green-apple-cured-resin-gummies-10pk-x-10mg-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-honey-banana-live-rosin-jar-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-jungle-cake-live-rosin-aio-vape-0-8g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-late-checkout-cured-resin-aio-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-lemon-cured-resin-gummies-10pk-x-10mg-100mg",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-melted-strawberries-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-pancakes-live-rosin-2g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-strawberry-cream-x-black-maple-hash-hole-2-6g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-tropicana-banana-x-kool-whip-hash-hole-2-6g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/umamii-umamii-wedding-mintz-x-gmo-hash-hole-2-6g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/wizard-trees-wizard-trees-antidote-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/wizard-trees-wizard-trees-tide-banger-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/wizard-trees-wizard-trees-tide-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/wizard-trees-wizard-trees-voodoo-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/wizard-trees-wizard-trees-wizard-og-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/wizard-trees-wizard-trees-wizzy-live-resin-aio-1g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens-store/product/wizard-trees-wizard-trees-zoza-flower-3-5g",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/albertson",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/bayside",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/bellerose",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/bethpage",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/cambria-heights",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/cold-spring-harbor",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/douglaston",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/east-meadow",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/elmont",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/floral-park",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/floral-park-village",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/flushing",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/franklin-square",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/fresh-meadows",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/garden-city",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/glen-oaks",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/great-neck",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/hillcrest",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/hollis",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/huntington",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/jamaica",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/jamaica-estates",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/jericho",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/levittown",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/little-neck",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/manhasset",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/mineola",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/near/americana-manhasset",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/near/green-acres",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/near/ubs-arena",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/new-hyde-park",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/oakland-gardens",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/plainview",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/port-washington",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/roslyn",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/shop/beverages",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/shop/concentrates",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/shop/edibles",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/shop/flower",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/shop/pre-rolls",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/shop/vapes",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/st-albans",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/syosset",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/valley-stream",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/westbury",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/queens/whitestone",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/reviews",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/specials",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/terms",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "all, max-image-preview:large, max-snippet:-1"
+        }
+      ]
+    },
+    {
+      "source": "/llms.txt",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}

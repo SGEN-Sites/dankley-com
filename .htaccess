@@ -1,0 +1,1295 @@
+# site-reforge redirect map (Apache). Each source redirect matched exactly: mod_alias Redirect is a prefix match.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # /contact serves contact.html, unless a real file or directory answers it.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+)$ $1.html [L]
+</IfModule>
+<IfModule mod_headers.c>
+  <If "%{REQUEST_URI} in { '/', '/index.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/about', '/about.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/accessibility', '/accessibility.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/app-download', '/app-download.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brand-popup-application', '/brand-popup-application.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands', '/brands.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/1slice', '/brands/1slice.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/alchemy-pure', '/brands/alchemy-pure.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/ayrloom', '/brands/ayrloom.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/bodega-boyz', '/brands/bodega-boyz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/camino', '/brands/camino.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/fernway', '/brands/fernway.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/hai', '/brands/hai.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/jaunty', '/brands/jaunty.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/layup', '/brands/layup.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/mfny', '/brands/mfny.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/olio', '/brands/olio.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/pax', '/brands/pax.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/royal-leaf', '/brands/royal-leaf.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/stiiizy', '/brands/stiiizy.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/toro-glass', '/brands/toro-glass.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/trout-and-co', '/brands/trout-and-co.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/brands/umamii', '/brands/umamii.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/contact', '/contact.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/delivery', '/delivery.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/events', '/events.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/events/710', '/events/710.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn', '/learn.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/concentrates-101-rosin-resin', '/learn/concentrates-101-rosin-resin.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/edibles-guide-start-low', '/learn/edibles-guide-start-low.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/fidi-lunch-break-guide', '/learn/fidi-lunch-break-guide.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/first-delivery-walkthrough', '/learn/first-delivery-walkthrough.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/first-dispensary-visit-guide', '/learn/first-dispensary-visit-guide.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/flower-buying-guide', '/learn/flower-buying-guide.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/home-storage-safety', '/learn/home-storage-safety.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/how-cannabis-delivery-works-ny', '/learn/how-cannabis-delivery-works-ny.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/how-to-read-a-coa', '/learn/how-to-read-a-coa.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/indica-sativa-terpenes-truth', '/learn/indica-sativa-terpenes-truth.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/licensed-vs-delivery-apps', '/learn/licensed-vs-delivery-apps.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/lirr-dispensary-guide', '/learn/lirr-dispensary-guide.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/nassau-county-weed-delivery', '/learn/nassau-county-weed-delivery.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/ny-cannabis-purchase-limits', '/learn/ny-cannabis-purchase-limits.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/pre-rolls-guide', '/learn/pre-rolls-guide.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/tinctures-101', '/learn/tinctures-101.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/vapes-101-batteries-carts', '/learn/vapes-101-batteries-carts.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/learn/verify-licensed-dispensary-ny', '/learn/verify-licensed-dispensary-ny.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan', '/manhattan.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/battery-park-city', '/manhattan/battery-park-city.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/chinatown', '/manhattan/chinatown.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/civic-center', '/manhattan/civic-center.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/deals', '/manhattan/deals.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/fulton-center', '/manhattan/fulton-center.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/lower-east-side', '/manhattan/lower-east-side.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/rewards', '/manhattan/rewards.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/shop/concentrates', '/manhattan/shop/concentrates.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/shop/edibles', '/manhattan/shop/edibles.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/shop/flower', '/manhattan/shop/flower.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/shop/pre-rolls', '/manhattan/shop/pre-rolls.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/shop/vapes', '/manhattan/shop/vapes.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/soho', '/manhattan/soho.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/south-street-seaport', '/manhattan/south-street-seaport.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/tribeca', '/manhattan/tribeca.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/two-bridges', '/manhattan/two-bridges.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/manhattan/wall-street', '/manhattan/wall-street.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/privacy-policy', '/privacy-policy.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens', '/queens.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store', '/queens-store.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/cart', '/queens-store/cart.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/accessory', '/queens-store/category/accessory.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/beverages', '/queens-store/category/beverages.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/carts', '/queens-store/category/carts.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/concentrate', '/queens-store/category/concentrate.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/edible', '/queens-store/category/edible.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/flower', '/queens-store/category/flower.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/preroll', '/queens-store/category/preroll.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/category/specials', '/queens-store/category/specials.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-bliss-pills-1-1-thccbd-20pk-100mg', '/queens-store/product/1906-1906-bliss-pills-1-1-thccbd-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-bliss-pills-1-1-thccbd-2pk-10mg', '/queens-store/product/1906-1906-bliss-pills-1-1-thccbd-2pk-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-boost-30', '/queens-store/product/1906-1906-boost-30.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-boost-5-pills-2pk-10mg', '/queens-store/product/1906-1906-boost-5-pills-2pk-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-chill-pills-1-1-5-thccbgcbd-20pk-100mg', '/queens-store/product/1906-1906-chill-pills-1-1-5-thccbgcbd-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-chill-pills-1-5-thccbd-2pk-10mg', '/queens-store/product/1906-1906-chill-pills-1-5-thccbd-2pk-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-genius-pills-1-1-1-thccbdcbg-30pk-75mg', '/queens-store/product/1906-1906-genius-pills-1-1-1-thccbdcbg-30pk-75mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-genius-pills-1-1-1-thccbdcbg-4pk-10mg', '/queens-store/product/1906-1906-genius-pills-1-1-1-thccbdcbg-4pk-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-go-chocolate-coffee-beans-1-1-thccbd-20pk-100mg', '/queens-store/product/1906-1906-go-chocolate-coffee-beans-1-1-thccbd-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-go-pills-1-1-thccbd-20pk-100mg', '/queens-store/product/1906-1906-go-pills-1-1-thccbd-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-go-pills-1-1-thccbd-2pk-10mg', '/queens-store/product/1906-1906-go-pills-1-1-thccbd-2pk-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-love-pills-1-1-thccbd-4pk-10mg', '/queens-store/product/1906-1906-love-pills-1-1-thccbd-4pk-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-relief-am-sour-watermelon-gummies-4pk-100mg', '/queens-store/product/1906-1906-relief-am-sour-watermelon-gummies-4pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-relief-am-sour-watermelon-single-gummy-25mg', '/queens-store/product/1906-1906-relief-am-sour-watermelon-single-gummy-25mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-relief-pm-plum-gummies-4pk-100mg', '/queens-store/product/1906-1906-relief-pm-plum-gummies-4pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1906-1906-relief-pm-plum-single-gummy-25mg', '/queens-store/product/1906-1906-relief-pm-plum-single-gummy-25mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-berried-treasure-flower-3-5g', '/queens-store/product/1slice-1slice-berried-treasure-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-cherrylicious-flower-3-5g', '/queens-store/product/1slice-1slice-cherrylicious-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-last-supper-flower-3-5g', '/queens-store/product/1slice-1slice-last-supper-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-mac-1-flower-3-5g', '/queens-store/product/1slice-1slice-mac-1-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-papaya-fuel-flower-3-5g', '/queens-store/product/1slice-1slice-papaya-fuel-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-sour-dawg-flower-3-5g', '/queens-store/product/1slice-1slice-sour-dawg-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-sowahh-diesel-bx2-preroll-1-1g', '/queens-store/product/1slice-1slice-sowahh-diesel-bx2-preroll-1-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-udderly-strawberry-flower-3-5g', '/queens-store/product/1slice-1slice-udderly-strawberry-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-udderly-strawberry-preroll-1-1g', '/queens-store/product/1slice-1slice-udderly-strawberry-preroll-1-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/1slice-1slice-zowahh-v2-0-preroll-1-1g', '/queens-store/product/1slice-1slice-zowahh-v2-0-preroll-1-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/2x-baked-2x-baked-diesel-burger-live-resin-aio-1g', '/queens-store/product/2x-baked-2x-baked-diesel-burger-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/2x-baked-2x-baked-papaya-bomb-x-trop-cherry-hash-hole-1-5g', '/queens-store/product/2x-baked-2x-baked-papaya-bomb-x-trop-cherry-hash-hole-1-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/2x-baked-2x-baked-purple-punch-live-resin-aio-1g', '/queens-store/product/2x-baked-2x-baked-purple-punch-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/5-boro-5-boro-cereal-milk-flower-0-7g-dime', '/queens-store/product/5-boro-5-boro-cereal-milk-flower-0-7g-dime.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/5-boro-5-boro-permanent-marker-flower-0-7g-dime', '/queens-store/product/5-boro-5-boro-permanent-marker-flower-0-7g-dime.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/a1-ducksauce-a1-ducksauce-lotus-flower-bomb-flower-3-5g', '/queens-store/product/a1-ducksauce-a1-ducksauce-lotus-flower-bomb-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-apricot-cold-cure-live-rosin-1g', '/queens-store/product/alchemy-pure-alchemy-pure-apricot-cold-cure-live-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-bolinas-live-rosin-cart-0-5g', '/queens-store/product/alchemy-pure-alchemy-pure-bolinas-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-bolinas-rosin-1g', '/queens-store/product/alchemy-pure-alchemy-pure-bolinas-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-cel-ray-flower-0-7g', '/queens-store/product/alchemy-pure-alchemy-pure-cel-ray-flower-0-7g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-double-og-preroll-0-5g', '/queens-store/product/alchemy-pure-alchemy-pure-double-og-preroll-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-forbidden-grapefruit-rosin-1g', '/queens-store/product/alchemy-pure-alchemy-pure-forbidden-grapefruit-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-grape-bubblegum-flower-0-7g', '/queens-store/product/alchemy-pure-alchemy-pure-grape-bubblegum-flower-0-7g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-grape-bubblegum-live-rosin-cart-0-5g', '/queens-store/product/alchemy-pure-alchemy-pure-grape-bubblegum-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-guava-cold-cure-live-rosin-1g', '/queens-store/product/alchemy-pure-alchemy-pure-guava-cold-cure-live-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-marakesh-rosin-1g', '/queens-store/product/alchemy-pure-alchemy-pure-marakesh-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-night', '/queens-store/product/alchemy-pure-alchemy-pure-night.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-papaya-cookies-live-rosin-cart-0-5g', '/queens-store/product/alchemy-pure-alchemy-pure-papaya-cookies-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alchemy-pure-alchemy-pure-saffron-flower-0-7g', '/queens-store/product/alchemy-pure-alchemy-pure-saffron-flower-0-7g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/alien-labs-alien-labs-brain-wash-flower-14g', '/queens-store/product/alien-labs-alien-labs-brain-wash-flower-14g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/american-hash-makers-ahm-ice-cream-cake-rosin-1g', '/queens-store/product/american-hash-makers-ahm-ice-cream-cake-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/american-hash-makers-ahm-papaya-cake-rosin-1g', '/queens-store/product/american-hash-makers-ahm-papaya-cake-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/anthem-anthem-acapulco-gold-glass-tip-infused-preroll-5pk-x-0-5g', '/queens-store/product/anthem-anthem-acapulco-gold-glass-tip-infused-preroll-5pk-x-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/anthem-anthem-blue-dream-glass-tip-infused-prerolls-5pk-x-0-5g-2-5g', '/queens-store/product/anthem-anthem-blue-dream-glass-tip-infused-prerolls-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/anthem-anthem-durban-poison-glass-tip-infused-prerolls-5pk-x-0-5g-2-5g', '/queens-store/product/anthem-anthem-durban-poison-glass-tip-infused-prerolls-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/anthem-anthem-jet-fuel-infused-preroll-glass-tip-1g', '/queens-store/product/anthem-anthem-jet-fuel-infused-preroll-glass-tip-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/anthem-anthem-jet-fuel-infused-preroll-glass-tip-5pk-x-0-5g-2-5g', '/queens-store/product/anthem-anthem-jet-fuel-infused-preroll-glass-tip-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/anthem-anthem-king-louis-xiii-glass-tip-infused-preroll-5pk-x-0-5g', '/queens-store/product/anthem-anthem-king-louis-xiii-glass-tip-infused-preroll-5pk-x-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-alaskan-thunder-fuck-aio-vape-1g', '/queens-store/product/ayrloom-ayrloom-alaskan-thunder-fuck-aio-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-beverage-enhancer-tincture-300mg', '/queens-store/product/ayrloom-ayrloom-beverage-enhancer-tincture-300mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-black-cherry-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-black-cherry-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-blue-widow-aio-vape-1g', '/queens-store/product/ayrloom-ayrloom-blue-widow-aio-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-cereal-milk-aio-vape-1g', '/queens-store/product/ayrloom-ayrloom-cereal-milk-aio-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-cherry-cola-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-cherry-cola-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-cran-apple-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-cran-apple-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-dreamweaver-1-3-thccbn-gummies-10pk-100mg', '/queens-store/product/ayrloom-ayrloom-dreamweaver-1-3-thccbn-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-everyday-drops-tinctures-15-45-1-1-thccbdcbcthcv-150mg', '/queens-store/product/ayrloom-ayrloom-everyday-drops-tinctures-15-45-1-1-thccbdcbcthcv-150mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-half-half-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-half-half-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-high-dose-tincture-1000mg', '/queens-store/product/ayrloom-ayrloom-high-dose-tincture-1000mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-honeycrisp-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-honeycrisp-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-honeycrisp-5-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-honeycrisp-5-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-lemonade-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-lemonade-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-lime-haze-distillate-aio-1g', '/queens-store/product/ayrloom-ayrloom-lime-haze-distillate-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-lychee-dream-aio-vape-1g', '/queens-store/product/ayrloom-ayrloom-lychee-dream-aio-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-orange-creamsicle-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-orange-creamsicle-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-orchard-sunrise-10-5-thccbg-10pk-100mg', '/queens-store/product/ayrloom-ayrloom-orchard-sunrise-10-5-thccbg-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-pillow-talk-2-1-thccbn-gummies-10pk-100mg', '/queens-store/product/ayrloom-ayrloom-pillow-talk-2-1-thccbn-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-pillow-talk-300-1500-thccbn-tincture-300mg', '/queens-store/product/ayrloom-ayrloom-pillow-talk-300-1500-thccbn-tincture-300mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-pineapple-express-aio-vape-1g', '/queens-store/product/ayrloom-ayrloom-pineapple-express-aio-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-pineapple-mango-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-pineapple-mango-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-rescue-topicals-1000-1000-thccbd-1000mg', '/queens-store/product/ayrloom-ayrloom-rescue-topicals-1000-1000-thccbd-1000mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-restore-topicals-1000-1000-thccbd-1000mg', '/queens-store/product/ayrloom-ayrloom-restore-topicals-1000-1000-thccbd-1000mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-revive-1000-1000-thccbd-balm-2-3oz', '/queens-store/product/ayrloom-ayrloom-revive-1000-1000-thccbd-balm-2-3oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-root-beer-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-root-beer-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-rose-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-rose-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-sour-watermelon-1-1-1-thccbdcbg-10pk-100mg', '/queens-store/product/ayrloom-ayrloom-sour-watermelon-1-1-1-thccbdcbg-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-vanilla-cola-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-vanilla-cola-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ayrloom-ayrloom-yuzu-citrus-10-5-thccbd-beverage-12oz', '/queens-store/product/ayrloom-ayrloom-yuzu-citrus-10-5-thccbd-beverage-12oz.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/blaze-blaze-grape-gas-indoor-flower-3-5g', '/queens-store/product/blaze-blaze-grape-gas-indoor-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/blaze-blaze-jelly-cake-indoor-flower-3-5g', '/queens-store/product/blaze-blaze-jelly-cake-indoor-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/blaze-blaze-lemon-cherry-x-z-animal-indoor-flower-3-5g', '/queens-store/product/blaze-blaze-lemon-cherry-x-z-animal-indoor-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/blaze-blaze-permanent-cherries-indoor-flower-3-5g', '/queens-store/product/blaze-blaze-permanent-cherries-indoor-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/blaze-blaze-tangerine-twist-indoor-flower-3-5g', '/queens-store/product/blaze-blaze-tangerine-twist-indoor-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-blueberry-muffin-loosie-diamond-infused-preroll-1-25g', '/queens-store/product/bodega-boyz-bodega-boyz-blueberry-muffin-loosie-diamond-infused-preroll-1-25g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-brooklyn-cherries-x-lemon-cherry-gelato-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g', '/queens-store/product/bodega-boyz-bodega-boyz-brooklyn-cherries-x-lemon-cherry-gelato-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-bubble-gum-gelato-x-cotton-candy-breath-indica-x-indica-deuces-duel-chamber-live-resin-aio-1g', '/queens-store/product/bodega-boyz-bodega-boyz-bubble-gum-gelato-x-cotton-candy-breath-indica-x-indica-deuces-duel-chamber-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-candy-funk-x-peach-sherbert-hybrid-x-hybrid-deuces-duel-chamber-live-resin-aio-1g', '/queens-store/product/bodega-boyz-bodega-boyz-candy-funk-x-peach-sherbert-hybrid-x-hybrid-deuces-duel-chamber-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-king-cone-refined-1g-1pk', '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-king-cone-refined-1g-1pk.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-king-cones-refined-1g-3pk', '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-king-cones-refined-1g-3pk.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-party-cone-refined-2g-1pk', '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-party-cone-refined-2g-1pk.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-party-cone-unrefined-2g-1pk', '/queens-store/product/bodega-boyz-bodega-boyz-ceramic-tip-party-cone-unrefined-2g-1pk.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-oj-hi-c-x-vanilla-creme-brulee-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g', '/queens-store/product/bodega-boyz-bodega-boyz-oj-hi-c-x-vanilla-creme-brulee-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-orange-burst-loosie-diamond-infused-preroll-1-25g', '/queens-store/product/bodega-boyz-bodega-boyz-orange-burst-loosie-diamond-infused-preroll-1-25g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-peach-gasolina-loosie-diamond-infused-preroll-1-25g', '/queens-store/product/bodega-boyz-bodega-boyz-peach-gasolina-loosie-diamond-infused-preroll-1-25g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-pink-guava-runtz-x-blueberry-certz-indica-x-indica-deuces-duel-chamber-live-resin-aio-1g', '/queens-store/product/bodega-boyz-bodega-boyz-pink-guava-runtz-x-blueberry-certz-indica-x-indica-deuces-duel-chamber-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-sour-diesel-x-uptown-haze-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g', '/queens-store/product/bodega-boyz-bodega-boyz-sour-diesel-x-uptown-haze-sativa-x-indica-deuces-duel-chamber-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/bodega-boyz-bodega-boyz-watermelon-z-x-pineapple-slushie-sativa-x-sativa-deuces-duel-chamber-live-resin-aio-1g', '/queens-store/product/bodega-boyz-bodega-boyz-watermelon-z-x-pineapple-slushie-sativa-x-sativa-deuces-duel-chamber-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-chews-boysenberry-10-5-5-thccbncbg-10pk-100mg', '/queens-store/product/camino-camino-chews-boysenberry-10-5-5-thccbncbg-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-chews-forest-berry-10-5-5-thcthcvcbc-10pk-100mg', '/queens-store/product/camino-camino-chews-forest-berry-10-5-5-thcthcvcbc-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-chews-golden-peach-10-10-thccbg-10pk-100mg', '/queens-store/product/camino-camino-chews-golden-peach-10-10-thccbg-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-chews-pineapple-paradise-10-10-thccbc-10pk-100mg', '/queens-store/product/camino-camino-chews-pineapple-paradise-10-10-thccbc-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-freshly-squeezed-gummies-5-10-thccbg-20pk-100mg', '/queens-store/product/camino-camino-freshly-squeezed-gummies-5-10-thccbg-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-midnight-blueberry-gummies-5-1-thccbn-20pk-100mg', '/queens-store/product/camino-camino-midnight-blueberry-gummies-5-1-thccbn-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-pineapple-habanero-20pk-100mg', '/queens-store/product/camino-camino-pineapple-habanero-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-sours-blackberry-dream-gummies-101010-cbdcbnthc-10pk-100mg', '/queens-store/product/camino-camino-sours-blackberry-dream-gummies-101010-cbdcbnthc-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-sours-strawberry-sunset-gummies-10pk-100mg', '/queens-store/product/camino-camino-sours-strawberry-sunset-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-sours-tropical-burst-gummies-10pk-100mg', '/queens-store/product/camino-camino-sours-tropical-burst-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-sours-watermelon-spritz-10pk-100mg', '/queens-store/product/camino-camino-sours-watermelon-spritz-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-sparkling-pear-gummies-2-6-thccbd-20pk-40mg', '/queens-store/product/camino-camino-sparkling-pear-gummies-2-6-thccbd-20pk-40mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-wild-berry-20pk-100mg', '/queens-store/product/camino-camino-wild-berry-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/camino-camino-wild-cherry-gummies-5-5-5-thccbgcbc-20pk-100mg', '/queens-store/product/camino-camino-wild-cherry-gummies-5-5-5-thccbgcbc-20pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-black-currant-nighttime-gummies-1-1-1-thccbdcbn-10pk-100mg', '/queens-store/product/cycling-frog-cycling-frog-black-currant-nighttime-gummies-1-1-1-thccbdcbn-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-black-currant-thc-seltzer-10-10-thccbd-10mg', '/queens-store/product/cycling-frog-cycling-frog-black-currant-thc-seltzer-10-10-thccbd-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-blue-razz-anytime-gummies-10pk-100mg', '/queens-store/product/cycling-frog-cycling-frog-blue-razz-anytime-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-cran-apple-nighttime-gummies-1-1-thccbn-10pk-100mg', '/queens-store/product/cycling-frog-cycling-frog-cran-apple-nighttime-gummies-1-1-thccbn-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-cran-raspberry-thc-seltzer-10-10-thccbd-10mg', '/queens-store/product/cycling-frog-cycling-frog-cran-raspberry-thc-seltzer-10-10-thccbd-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-mango-passionfruit-daytime-gummies-1-1-thccbg-10pk-100mg', '/queens-store/product/cycling-frog-cycling-frog-mango-passionfruit-daytime-gummies-1-1-thccbg-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-passionfruit-anytime-gummies-1-1-thccbd-10pk-100mg', '/queens-store/product/cycling-frog-cycling-frog-passionfruit-anytime-gummies-1-1-thccbd-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-ruby-grapefruit-thc-seltzer-10-10-thccbd-10mg', '/queens-store/product/cycling-frog-cycling-frog-ruby-grapefruit-thc-seltzer-10-10-thccbd-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/cycling-frog-cycling-frog-wild-cherry-thc-seltzer-10-10-thccbd-10mg', '/queens-store/product/cycling-frog-cycling-frog-wild-cherry-thc-seltzer-10-10-thccbd-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-alpine-strawberry-aio-traveler-pro-vape-1g', '/queens-store/product/fernway-fernway-alpine-strawberry-aio-traveler-pro-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-banana-bread-aio-traveler-pro-vape-2g', '/queens-store/product/fernway-fernway-banana-bread-aio-traveler-pro-vape-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-glass-slipper-live-aio-traveler-pro-vape-1g', '/queens-store/product/fernway-fernway-glass-slipper-live-aio-traveler-pro-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-mandarin-orange-cart-1g', '/queens-store/product/fernway-fernway-mandarin-orange-cart-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-pineapple-express-aio-traveler-pro-vape-1g', '/queens-store/product/fernway-fernway-pineapple-express-aio-traveler-pro-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-pumpkin-spice-aio-traveler-pro-vape-1g', '/queens-store/product/fernway-fernway-pumpkin-spice-aio-traveler-pro-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-purple-sunset-live-aio-traveler-pro-vape-1g', '/queens-store/product/fernway-fernway-purple-sunset-live-aio-traveler-pro-vape-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/fernway-fernway-red-headed-stranger-aio-traveler-vape-0-3g', '/queens-store/product/fernway-fernway-red-headed-stranger-aio-traveler-vape-0-3g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/find-find-double-og-chem-flower-3-5g', '/queens-store/product/find-find-double-og-chem-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/focus-v-focus-v-carta-3-kit-black', '/queens-store/product/focus-v-focus-v-carta-3-kit-black.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/frosty-frosty-moonbow-live-rosin-1g', '/queens-store/product/frosty-frosty-moonbow-live-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/grassroots-grassroots-blue-lobster-flower-14g', '/queens-store/product/grassroots-grassroots-blue-lobster-flower-14g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/harney-brothers-harney-brothers-big-apple-1-1-cbd-thc-juice-drink-16oz-10mg', '/queens-store/product/harney-brothers-harney-brothers-big-apple-1-1-cbd-thc-juice-drink-16oz-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/harney-brothers-harney-brothers-blood-orange-1-1-cbd-thc-herbal-tea-16oz-10mg', '/queens-store/product/harney-brothers-harney-brothers-blood-orange-1-1-cbd-thc-herbal-tea-16oz-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/harney-brothers-harney-brothers-butterfly-disco-lemonade-1-1-cbd-thc-juice-drink-16oz-10mg', '/queens-store/product/harney-brothers-harney-brothers-butterfly-disco-lemonade-1-1-cbd-thc-juice-drink-16oz-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/harney-brothers-harney-brothers-just-thc-tincture-30ml-1000mg', '/queens-store/product/harney-brothers-harney-brothers-just-thc-tincture-30ml-1000mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/hepworth-hepworth-bermuda-triangle-live-resin-sugar-1g', '/queens-store/product/hepworth-hepworth-bermuda-triangle-live-resin-sugar-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/hepworth-hepworth-terp-poison-live-resin-sugar-1g', '/queens-store/product/hepworth-hepworth-terp-poison-live-resin-sugar-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/holiday-holiday-airplane-mode-blueberry-black-tea-beverage-10-5-thccbg-12oz-10mg', '/queens-store/product/holiday-holiday-airplane-mode-blueberry-black-tea-beverage-10-5-thccbg-12oz-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/holiday-holiday-day-trip-lemon-lime-slushie-beverage-12oz-10mg', '/queens-store/product/holiday-holiday-day-trip-lemon-lime-slushie-beverage-12oz-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/holiday-holiday-golden-hour-fruit-punch-beverage-12oz-10mg', '/queens-store/product/holiday-holiday-golden-hour-fruit-punch-beverage-12oz-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/holiday-holiday-leisure-mango-jasmine-green-tea-beverage-10-5-thccbd-12oz-10mg', '/queens-store/product/holiday-holiday-leisure-mango-jasmine-green-tea-beverage-10-5-thccbd-12oz-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/honey-king-honey-king-gorilla-glue-hybrid-kief-diamond-infused-preroll-1-5g', '/queens-store/product/honey-king-honey-king-gorilla-glue-hybrid-kief-diamond-infused-preroll-1-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/honey-king-honey-king-grape-ape-flower-3-5g', '/queens-store/product/honey-king-honey-king-grape-ape-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/honey-king-honey-king-grape-ape-indica-liquid-diamond-live-resin-aio-2g', '/queens-store/product/honey-king-honey-king-grape-ape-indica-liquid-diamond-live-resin-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/honey-king-honey-king-kosher-kush-hybrid-liquid-diamond-live-resin-aio-2g', '/queens-store/product/honey-king-honey-king-kosher-kush-hybrid-liquid-diamond-live-resin-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/honey-king-honey-king-strawberry-diesel-sativa-diamond-infused-preroll-1-5g', '/queens-store/product/honey-king-honey-king-strawberry-diesel-sativa-diamond-infused-preroll-1-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/honey-king-honey-king-strawberry-lemon-haze-sativa-liquid-diamond-live-resin-aio-2g', '/queens-store/product/honey-king-honey-king-strawberry-lemon-haze-sativa-liquid-diamond-live-resin-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/international-hash-international-hash-cherry-slushie-cold-cure-hash-rosin-1g', '/queens-store/product/international-hash-international-hash-cherry-slushie-cold-cure-hash-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/international-hash-international-hash-garlic-naan-cold-cure-hash-rosin-1g', '/queens-store/product/international-hash-international-hash-garlic-naan-cold-cure-hash-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-apples-bananas-liquid-diamonds-aio-1-5g', '/queens-store/product/jaunty-jaunty-apples-bananas-liquid-diamonds-aio-1-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-blueberry-stacks-hash-rosin-gummies-10pk-100mg', '/queens-store/product/jaunty-jaunty-blueberry-stacks-hash-rosin-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-crunch-n-munch-live-rosin-cart-0-5g', '/queens-store/product/jaunty-jaunty-crunch-n-munch-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-dreamberry-live-rosin-gummies-2pk-20mg', '/queens-store/product/jaunty-jaunty-dreamberry-live-rosin-gummies-2pk-20mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-gelato-33-live-resin-cart-1g', '/queens-store/product/jaunty-jaunty-gelato-33-live-resin-cart-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-ghost-train-haze-distillate-aio-1-5g', '/queens-store/product/jaunty-jaunty-ghost-train-haze-distillate-aio-1-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-heir-heads-live-resin-cart-1g', '/queens-store/product/jaunty-jaunty-heir-heads-live-resin-cart-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-jokerz-candy-live-rosin-cart-0-5g', '/queens-store/product/jaunty-jaunty-jokerz-candy-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-lemon-cherry-gelato-aio-distillate-1-5g', '/queens-store/product/jaunty-jaunty-lemon-cherry-gelato-aio-distillate-1-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-lemon-fresh-hash-hole-1g', '/queens-store/product/jaunty-jaunty-lemon-fresh-hash-hole-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-lsd-distillate-cart-1g', '/queens-store/product/jaunty-jaunty-lsd-distillate-cart-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-mango-sunrise-nano-edibles-100mg', '/queens-store/product/jaunty-jaunty-mango-sunrise-nano-edibles-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-mango-sunrise-nano-edibles-20mg', '/queens-store/product/jaunty-jaunty-mango-sunrise-nano-edibles-20mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-nimbus-snacks-live-resin-cart-1g', '/queens-store/product/jaunty-jaunty-nimbus-snacks-live-resin-cart-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-pineapple-express-distillate-cart-1g', '/queens-store/product/jaunty-jaunty-pineapple-express-distillate-cart-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-rainbow-sherbet-distillate-aio-1-5g', '/queens-store/product/jaunty-jaunty-rainbow-sherbet-distillate-aio-1-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-sour-orchard-hash-rosin-gummies-10pk-100mg', '/queens-store/product/jaunty-jaunty-sour-orchard-hash-rosin-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-sour-watermelon-nano-edibles-20mg', '/queens-store/product/jaunty-jaunty-sour-watermelon-nano-edibles-20mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jaunty-jaunty-strawberry-fields-hash-rosin-gummies-10pk-100mg', '/queens-store/product/jaunty-jaunty-strawberry-fields-hash-rosin-gummies-10pk-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/jetty-extracts-jetty-extracts-ccell-m3-mini-510-thread-battery', '/queens-store/product/jetty-extracts-jetty-extracts-ccell-m3-mini-510-thread-battery.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/layup-layup-beverage-lemonade-10mg', '/queens-store/product/layup-layup-beverage-lemonade-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/layup-layup-beverage-limeade-10mg', '/queens-store/product/layup-layup-beverage-limeade-10mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-candy-rain-live-resin-cart-1g', '/queens-store/product/mfny-mfny-candy-rain-live-resin-cart-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-chemdog-live-resin-cart-0-5g', '/queens-store/product/mfny-mfny-chemdog-live-resin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-chemdog-live-rosin-cart-0-5g', '/queens-store/product/mfny-mfny-chemdog-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-hash-burger-live-resin-aio-0-5g', '/queens-store/product/mfny-mfny-hash-burger-live-resin-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-hash-burger-live-resin-cart-2pk-x-0-5g-1g', '/queens-store/product/mfny-mfny-hash-burger-live-resin-cart-2pk-x-0-5g-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-hash-burger-live-rosin-badder-1g', '/queens-store/product/mfny-mfny-hash-burger-live-rosin-badder-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-hash-burger-x-hash-burger-live-resin-infused-preroll-4pk-x-0-75g-3g', '/queens-store/product/mfny-mfny-hash-burger-x-hash-burger-live-resin-infused-preroll-4pk-x-0-75g-3g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-honey-banana-live-rosin-cart-0-5g', '/queens-store/product/mfny-mfny-honey-banana-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-oishii-live-resin-tinctures-394mg-15ml', '/queens-store/product/mfny-mfny-oishii-live-resin-tinctures-394mg-15ml.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-sour-diesel-live-resin-cart-2pk-x-0-5g-1g', '/queens-store/product/mfny-mfny-sour-diesel-live-resin-cart-2pk-x-0-5g-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/mfny-mfny-super-lemon-haze-live-resin-cart-0-5g', '/queens-store/product/mfny-mfny-super-lemon-haze-live-resin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/olio-olio-jelly-roller-cold-cure-live-rosin-1g', '/queens-store/product/olio-olio-jelly-roller-cold-cure-live-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/olio-olio-jelly-roller-live-rosin-cart-0-5g', '/queens-store/product/olio-olio-jelly-roller-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/olio-olio-jelly-roller-rosin-aio-vape-0-5g', '/queens-store/product/olio-olio-jelly-roller-rosin-aio-vape-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/olio-olio-live-rosin-gummies-sour-cranberry-100mg', '/queens-store/product/olio-olio-live-rosin-gummies-sour-cranberry-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/olio-olio-live-rosin-gummies-sour-grape-100mg', '/queens-store/product/olio-olio-live-rosin-gummies-sour-grape-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/olio-olio-rainbow-sketti-live-rosin-cart-0-5g', '/queens-store/product/olio-olio-rainbow-sketti-live-rosin-cart-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-black-era-go-battery', '/queens-store/product/pax-pax-black-era-go-battery.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-black-era-lite-battery', '/queens-store/product/pax-pax-black-era-lite-battery.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-blue-dream-live-rosin-with-diamonds-pod-1g', '/queens-store/product/pax-pax-blue-dream-live-rosin-with-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-blue-gelato-diamonds-pod-1g', '/queens-store/product/pax-pax-blue-gelato-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-blue-zushi-high-purity-aio-1g', '/queens-store/product/pax-pax-blue-zushi-high-purity-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-blueberry-lavender-lemon-sleep-gummies-10pk-1-1-1-thccbncbd-100mg', '/queens-store/product/pax-pax-blueberry-lavender-lemon-sleep-gummies-10pk-1-1-1-thccbncbd-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-durban-poison-diamonds-pod-1g', '/queens-store/product/pax-pax-durban-poison-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-four-dry-herb-vaporizer-aurora-burst', '/queens-store/product/pax-pax-four-dry-herb-vaporizer-aurora-burst.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-four-dry-herb-vaporizer-onyx', '/queens-store/product/pax-pax-four-dry-herb-vaporizer-onyx.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-gmo-cookies-high-purity-aio-2g', '/queens-store/product/pax-pax-gmo-cookies-high-purity-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-heirloom-peach-live-rosin-gummies-100mg', '/queens-store/product/pax-pax-heirloom-peach-live-rosin-gummies-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-jack-herer-live-rosin-with-diamonds-pod-1g', '/queens-store/product/pax-pax-jack-herer-live-rosin-with-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-limoncello-haze-live-rosin-with-diamonds-pod-1g', '/queens-store/product/pax-pax-limoncello-haze-live-rosin-with-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-london-pound-cake-high-purity-aio-1g', '/queens-store/product/pax-pax-london-pound-cake-high-purity-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-london-pound-cake-high-purity-aio-2g', '/queens-store/product/pax-pax-london-pound-cake-high-purity-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-mini-2-dry-herb-vaporizer-onyx', '/queens-store/product/pax-pax-mini-2-dry-herb-vaporizer-onyx.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-northern-lights-live-rosin-diamonds-pod-1g', '/queens-store/product/pax-pax-northern-lights-live-rosin-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-oxblood-era-go-battery', '/queens-store/product/pax-pax-oxblood-era-go-battery.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-passionfruit-guava-uplift-gummies-10pk-2-1-thcthcv-100mg', '/queens-store/product/pax-pax-passionfruit-guava-uplift-gummies-10pk-2-1-thcthcv-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-pineapple-express-live-rosin-with-diamonds-pod-1g', '/queens-store/product/pax-pax-pineapple-express-live-rosin-with-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-platinum-purple-og-infused-flower-pucks-3-5g', '/queens-store/product/pax-pax-platinum-purple-og-infused-flower-pucks-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-purple-afghani-live-rosin-with-diamonds-pod-1g', '/queens-store/product/pax-pax-purple-afghani-live-rosin-with-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-rainbow-belts-live-rosin-diamonds-pod-1g', '/queens-store/product/pax-pax-rainbow-belts-live-rosin-diamonds-pod-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-raspberry-cherry-blossom-focus-gummies-10pk-1-1-1-thccbdcbg-100mg', '/queens-store/product/pax-pax-raspberry-cherry-blossom-focus-gummies-10pk-1-1-1-thccbdcbg-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-raspberry-lime-live-rosin-gummies-100mg', '/queens-store/product/pax-pax-raspberry-lime-live-rosin-gummies-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-sour-diesel-high-purity-aio-2g', '/queens-store/product/pax-pax-sour-diesel-high-purity-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-strawberry-cough-high-purity-aio-1g', '/queens-store/product/pax-pax-strawberry-cough-high-purity-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-white-widow-high-purity-aio-2g', '/queens-store/product/pax-pax-white-widow-high-purity-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/pax-pax-wild-strawberry-live-rosin-gummies-100mg', '/queens-store/product/pax-pax-wild-strawberry-live-rosin-gummies-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/riptip-riptip-amazonite-glass-filter-tip-11mm-decal', '/queens-store/product/riptip-riptip-amazonite-glass-filter-tip-11mm-decal.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/riptip-riptip-clear-glass-filter-tip-11mm-etched', '/queens-store/product/riptip-riptip-clear-glass-filter-tip-11mm-etched.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/riptip-riptip-jet-black-glass-filter-tip-11mm-etched', '/queens-store/product/riptip-riptip-jet-black-glass-filter-tip-11mm-etched.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-black-maple-preroll-2pk-x-0-5g-1g', '/queens-store/product/royal-leaf-royal-leaf-black-maple-preroll-2pk-x-0-5g-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-motor-breath-live-resin-aio-1g', '/queens-store/product/royal-leaf-royal-leaf-motor-breath-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-orange-push-pop-rosin-aio-1g', '/queens-store/product/royal-leaf-royal-leaf-orange-push-pop-rosin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-papaya-mimosa-live-rosin-2g', '/queens-store/product/royal-leaf-royal-leaf-papaya-mimosa-live-rosin-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-pinnacle-rosin-aio-1g', '/queens-store/product/royal-leaf-royal-leaf-pinnacle-rosin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-shake-shack-rosin-aio-1g', '/queens-store/product/royal-leaf-royal-leaf-shake-shack-rosin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-shake-shack-rosin-jar-2g', '/queens-store/product/royal-leaf-royal-leaf-shake-shack-rosin-jar-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-super-lemon-haze-live-resin-aio-1g', '/queens-store/product/royal-leaf-royal-leaf-super-lemon-haze-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-triangle-x-wedding-cake-live-rosin-2g', '/queens-store/product/royal-leaf-royal-leaf-triangle-x-wedding-cake-live-rosin-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-tropical-cocktail-live-rosin-2g', '/queens-store/product/royal-leaf-royal-leaf-tropical-cocktail-live-rosin-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/royal-leaf-royal-leaf-white-chocolate-chip-rosin-2g', '/queens-store/product/royal-leaf-royal-leaf-white-chocolate-chip-rosin-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-amnesia-haze-hash-infused-preroll-10pk-x-0-5g-5g', '/queens-store/product/ruby-farms-ruby-farms-amnesia-haze-hash-infused-preroll-10pk-x-0-5g-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-biscotti-jealousy-hash-infused-preroll-10pk-x-0-5g-5g', '/queens-store/product/ruby-farms-ruby-farms-biscotti-jealousy-hash-infused-preroll-10pk-x-0-5g-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-blue-dream-preroll-2pk-x-0-5g-1g', '/queens-store/product/ruby-farms-ruby-farms-blue-dream-preroll-2pk-x-0-5g-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-blueberry-dj-cut-hash-infused-preroll-10pk-x-0-5g-5g', '/queens-store/product/ruby-farms-ruby-farms-blueberry-dj-cut-hash-infused-preroll-10pk-x-0-5g-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-ghost-train-haze-2-classics-preroll-7pk-x-0-7g-5g', '/queens-store/product/ruby-farms-ruby-farms-ghost-train-haze-2-classics-preroll-7pk-x-0-7g-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-og-18-doobies-preroll-7pk-x-0-5g-3-5g', '/queens-store/product/ruby-farms-ruby-farms-og-18-doobies-preroll-7pk-x-0-5g-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-sour-diesel-classics-preroll-7pk-x-0-7g-5g', '/queens-store/product/ruby-farms-ruby-farms-sour-diesel-classics-preroll-7pk-x-0-7g-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-sour-diesel-hash-infused-preroll-2pk-x-0-5g-1g', '/queens-store/product/ruby-farms-ruby-farms-sour-diesel-hash-infused-preroll-2pk-x-0-5g-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/ruby-farms-ruby-farms-sunset-sherbert-hash-infused-preroll-10pk-x-0-5g-5g', '/queens-store/product/ruby-farms-ruby-farms-sunset-sherbert-hash-infused-preroll-10pk-x-0-5g-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/select-briq-2-live-resin-series-rainbow-zelato-2g', '/queens-store/product/select-briq-2-live-resin-series-rainbow-zelato-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/smoakland-smoakland-blue-dream-flower-28g', '/queens-store/product/smoakland-smoakland-blue-dream-flower-28g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-apple-fritter-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-apple-fritter-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-bar-battery-black', '/queens-store/product/stiiizy-stiiizy-bar-battery-black.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-biscotti-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-biscotti-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-biscotti-live-resin-infused-preroll-5pk-x-0-5g-2-5g', '/queens-store/product/stiiizy-stiiizy-biscotti-live-resin-infused-preroll-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-blue-burst-live-resin-infused-prerolls-5pk-x-0-5g-2-5g', '/queens-store/product/stiiizy-stiiizy-blue-burst-live-resin-infused-prerolls-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-blue-dream-live-resin-infused-preroll-1g', '/queens-store/product/stiiizy-stiiizy-blue-dream-live-resin-infused-preroll-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-gelato-infused-preroll-1g', '/queens-store/product/stiiizy-stiiizy-gelato-infused-preroll-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-gelato-live-resin-infused-preroll-5pk-x-0-5g-2-5g', '/queens-store/product/stiiizy-stiiizy-gelato-live-resin-infused-preroll-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-granddaddy-purple-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-granddaddy-purple-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-king-louis-xiii-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-king-louis-xiii-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-king-louis-xiii-live-resin-infused-preroll-5pk-x-0-5g-2-5g', '/queens-store/product/stiiizy-stiiizy-king-louis-xiii-live-resin-infused-preroll-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-magic-melon-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-magic-melon-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-magic-melon-distillate-aio-1g', '/queens-store/product/stiiizy-stiiizy-magic-melon-distillate-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-ny-diesel-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-ny-diesel-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-og-kush-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-og-kush-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-orange-sunset-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-orange-sunset-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-pineapple-express-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-pineapple-express-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-pineapple-express-infused-preroll-1g', '/queens-store/product/stiiizy-stiiizy-pineapple-express-infused-preroll-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-premium-jack-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-premium-jack-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-skywalker-og-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-skywalker-og-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-sour-diesel-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-sour-diesel-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-sour-tangie-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-sour-tangie-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-strawberry-cough-live-resin-infused-prerolls-5pk-x-0-5g-2-5g', '/queens-store/product/stiiizy-stiiizy-strawberry-cough-live-resin-infused-prerolls-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-strawberry-mango-infused-preroll-1g', '/queens-store/product/stiiizy-stiiizy-strawberry-mango-infused-preroll-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-strawberry-mango-live-resin-infused-preroll-5pk-x-0-5g-2-5g', '/queens-store/product/stiiizy-stiiizy-strawberry-mango-live-resin-infused-preroll-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-super-lemon-haze-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-super-lemon-haze-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-watermelon-z-distillate-aio-0-5g', '/queens-store/product/stiiizy-stiiizy-watermelon-z-distillate-aio-0-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-watermelon-z-live-resin-infused-prerolls-5pk-x-0-5g-2-5g', '/queens-store/product/stiiizy-stiiizy-watermelon-z-live-resin-infused-prerolls-5pk-x-0-5g-2-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-xl-pro-battery-camo', '/queens-store/product/stiiizy-stiiizy-xl-pro-battery-camo.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-xl-pro-battery-cheetah', '/queens-store/product/stiiizy-stiiizy-xl-pro-battery-cheetah.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/stiiizy-stiiizy-xl-pro-battery-pearl', '/queens-store/product/stiiizy-stiiizy-xl-pro-battery-pearl.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/trout-co-trout-co-champaya-tier-2-live-rosin-1g', '/queens-store/product/trout-co-trout-co-champaya-tier-2-live-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/trout-co-trout-co-morning-mimosa-tier-2-live-rosin-1g', '/queens-store/product/trout-co-trout-co-morning-mimosa-tier-2-live-rosin-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-cherry-cured-resin-gummies-10pk-x-10mg-100mg', '/queens-store/product/umamii-umamii-cherry-cured-resin-gummies-10pk-x-10mg-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-field-notes-cured-resin-aio-2g', '/queens-store/product/umamii-umamii-field-notes-cured-resin-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-gary-payton-live-rosin-2g', '/queens-store/product/umamii-umamii-gary-payton-live-rosin-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-green-apple-cured-resin-gummies-10pk-x-10mg-100mg', '/queens-store/product/umamii-umamii-green-apple-cured-resin-gummies-10pk-x-10mg-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-honey-banana-live-rosin-jar-1g', '/queens-store/product/umamii-umamii-honey-banana-live-rosin-jar-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-jungle-cake-live-rosin-aio-vape-0-8g', '/queens-store/product/umamii-umamii-jungle-cake-live-rosin-aio-vape-0-8g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-late-checkout-cured-resin-aio-2g', '/queens-store/product/umamii-umamii-late-checkout-cured-resin-aio-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-lemon-cured-resin-gummies-10pk-x-10mg-100mg', '/queens-store/product/umamii-umamii-lemon-cured-resin-gummies-10pk-x-10mg-100mg.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-melted-strawberries-flower-3-5g', '/queens-store/product/umamii-umamii-melted-strawberries-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-pancakes-live-rosin-2g', '/queens-store/product/umamii-umamii-pancakes-live-rosin-2g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-strawberry-cream-x-black-maple-hash-hole-2-6g', '/queens-store/product/umamii-umamii-strawberry-cream-x-black-maple-hash-hole-2-6g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-tropicana-banana-x-kool-whip-hash-hole-2-6g', '/queens-store/product/umamii-umamii-tropicana-banana-x-kool-whip-hash-hole-2-6g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/umamii-umamii-wedding-mintz-x-gmo-hash-hole-2-6g', '/queens-store/product/umamii-umamii-wedding-mintz-x-gmo-hash-hole-2-6g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/wizard-trees-wizard-trees-antidote-live-resin-aio-1g', '/queens-store/product/wizard-trees-wizard-trees-antidote-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/wizard-trees-wizard-trees-tide-banger-flower-3-5g', '/queens-store/product/wizard-trees-wizard-trees-tide-banger-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/wizard-trees-wizard-trees-tide-live-resin-aio-1g', '/queens-store/product/wizard-trees-wizard-trees-tide-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/wizard-trees-wizard-trees-voodoo-live-resin-aio-1g', '/queens-store/product/wizard-trees-wizard-trees-voodoo-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/wizard-trees-wizard-trees-wizard-og-flower-3-5g', '/queens-store/product/wizard-trees-wizard-trees-wizard-og-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/wizard-trees-wizard-trees-wizzy-live-resin-aio-1g', '/queens-store/product/wizard-trees-wizard-trees-wizzy-live-resin-aio-1g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens-store/product/wizard-trees-wizard-trees-zoza-flower-3-5g', '/queens-store/product/wizard-trees-wizard-trees-zoza-flower-3-5g.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/albertson', '/queens/albertson.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/bayside', '/queens/bayside.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/bellerose', '/queens/bellerose.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/bethpage', '/queens/bethpage.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/cambria-heights', '/queens/cambria-heights.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/cold-spring-harbor', '/queens/cold-spring-harbor.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/douglaston', '/queens/douglaston.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/east-meadow', '/queens/east-meadow.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/elmont', '/queens/elmont.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/floral-park', '/queens/floral-park.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/floral-park-village', '/queens/floral-park-village.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/flushing', '/queens/flushing.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/franklin-square', '/queens/franklin-square.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/fresh-meadows', '/queens/fresh-meadows.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/garden-city', '/queens/garden-city.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/glen-oaks', '/queens/glen-oaks.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/great-neck', '/queens/great-neck.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/hillcrest', '/queens/hillcrest.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/hollis', '/queens/hollis.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/huntington', '/queens/huntington.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/jamaica', '/queens/jamaica.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/jamaica-estates', '/queens/jamaica-estates.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/jericho', '/queens/jericho.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/levittown', '/queens/levittown.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/little-neck', '/queens/little-neck.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/manhasset', '/queens/manhasset.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/mineola', '/queens/mineola.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/near/americana-manhasset', '/queens/near/americana-manhasset.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/near/green-acres', '/queens/near/green-acres.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/near/ubs-arena', '/queens/near/ubs-arena.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/new-hyde-park', '/queens/new-hyde-park.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/oakland-gardens', '/queens/oakland-gardens.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/plainview', '/queens/plainview.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/port-washington', '/queens/port-washington.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/roslyn', '/queens/roslyn.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/shop/beverages', '/queens/shop/beverages.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/shop/concentrates', '/queens/shop/concentrates.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/shop/edibles', '/queens/shop/edibles.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/shop/flower', '/queens/shop/flower.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/shop/pre-rolls', '/queens/shop/pre-rolls.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/shop/vapes', '/queens/shop/vapes.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/st-albans', '/queens/st-albans.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/syosset', '/queens/syosset.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/valley-stream', '/queens/valley-stream.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/westbury', '/queens/westbury.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/queens/whitestone', '/queens/whitestone.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/reviews', '/reviews.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/specials', '/specials.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/terms', '/terms.html' }">
+    Header set X-Robots-Tag "all, max-image-preview:large, max-snippet:-1"
+  </If>
+  <If "%{REQUEST_URI} in { '/llms.txt' }">
+    Header set X-Robots-Tag "noindex"
+  </If>
+</IfModule>
